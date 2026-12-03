@@ -12,13 +12,11 @@
 
 ## Components
 - WebCAM (camera computer vision processing)
-- MicroSD Card 64GB Class 10 (card used for Raspberry Pi System boot and load)
-- Raspberry Pi 5V 3A USB-C Power Supply (The RP electric Supply)
 - ESP32-DevKitC-32D (ESP-32 Development Board) (The main controller board)
+- Arduino board (For local part of the road)
 - Traffic Light Module (3-Color LED Module) (the traffic light indication on the road)
 - 3 x Servo Motor SG90 (Emergency Gate, Speed Bump, and Pedestrian Gate or citizen lane gate)
-- MQ135 Gas Sensor Module (to detect air pollution in real life)
-- IR Sensor Module (Speed Detection Sensor 1 and 2)
+- 2 x IR Sensor Module (Speed Detection Sensor 1 and 2)
 - LDR Module (Light Dependent Resistor) (detecting day or night)
 - HC-SR04 Ultrasonic Sensor (detecting if there are cars at night)
 - Push Button (Pedestrian Crossing System)
@@ -28,8 +26,6 @@
 - 5V 3A Power Supply (External) (to power the project with sufficient supply)
 - Resistor 220Ω 1/4W (for Street LEDs)
 - White LED 5mm (Street Lights)
-- HDMI to mini HDMI Cable (for Raspberry Pi) (to be connected with the monitor)
-- 3 in 1 USB C SD Card Reader USB C to SD/Micro SD/USB 3.0 Adapter TF Memory Card Reader Compatible with Type C Devices (to upload the RP system)
 
 ## Components images
 <div style="display: flex; flex-wrap: wrap; gap: 10px;">
