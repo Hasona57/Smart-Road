@@ -34,8 +34,6 @@
 ## Components images
 <div style="display: flex; flex-wrap: wrap; gap: 10px;">
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmsrLPwu0O2U8fGgXK7gI-uRS-f0YfPm6gtFPQ8PU_7lEaeLPh-ZlOf24&s=10" width="300" height="300">
-  <img src="Images/SDcard.jpg" width="300" height="300">
-  <img src="Images/RaspberryPiTypeCadapter.jpg" width="300" height="300">
   <img src="Images/ESP32-WROOM-Board.jpg" width="300" height="300">
   <img src="Images/trafficlightmodule.jpg" width="300" height="300">
   <img src="Images/Servo-Motor-SG90.jpg" width="300" height="300">
