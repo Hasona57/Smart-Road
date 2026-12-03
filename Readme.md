@@ -96,7 +96,4 @@
 - https://wokwi.com/projects/453387951416239105 (ESP32 code)
 
 ## cost
-- As shown in [BOM.csv](https://github.com/Hasona57/Smart-Road/blob/79e5c046aa0be40c0b9f62295015dc0e1bf572b4/BOM.csv) approxmate price is 8835 EGP
-- For me, I have some of the components as I have an LCD I2C, a Push button, an LDR, 3 servos, a traffic light, a breadboard, an ESP32, LEDs, a Relay, a 5V Adapter, some Resistance, and 2 IRs, so it will be ~7935.5 EGP (Egyptian Pounds) to calculate the new cost please remove the price of the PI and add 350 which is the price of the webcam and then it become approximately .
-
-## This project is for Hack Club Blueprint for more information [Hack-Club-Blueprint](https://blueprint.hackclub.com/)
+- As shown in [BOM.csv](https://github.com/Hasona57/Smart-Road/blob/79e5c046aa0be40c0b9f62295015dc0e1bf572b4/BOM.csv) approxmate price is **2,185.5 EGP**.
